@@ -8,11 +8,11 @@ The schedule is loosely defined and likely to change.
 | ----- | ------- | ------------------------------------------------------------ | ----------------------------------------------------- |
 | 1     | 3/8     | intro to course and to scientific computing;<br>environments, workflows |                                                       |
 | 2     | 4/8     | version control<br />NumPy                                   | qubits, quantum circuit simulation                    |
-| 3     | 5/8     | more NumPy                                                   | quantum circuit simulation<br>~~random circuit sampling~~ |
-| 4     | 6/8     | visualisation                                                | continuous-variable states                            |
-| 5     | 7/8     | QuTiP;<br>profiling code                                     | continuous-variable states<br>cavity QED              |
-| 6     | 10/8    | data analysis;<br>file I/O                                   | realistic squeezed light                              |
-| 7     | 11/8    | packaging<br>speeding up<br>other relevant packages and tools | teleportation simulation                              |
+| 3     | 5/8     | more NumPy                                                   | quantum circuit simulation |
+| 4     | 6/8     | visualisation                                                | parametrized circuits                            |
+| 5     | 7/8     | notebook presentation;<br>profiling code                                     | continuous-variable states             |
+| 6     | 10/8    | QuTiP                            | continuous-variable states<br>cavity QED                               |
+| 7     | 11/8    | data analysis;<br>file I/O;<br>(packaging?) | realistic squeezed light                              |
 | 8     | 12/8    | guided mini-project:<br />modeling, simulation,  analysis, presentation | quantum state generation + tomography                 |
 | 9–13  | 13–19/8 | Project work                                                 | your choice!                                          |
 | 14–15 | 20–21/8 | Project presentations + feedback                             |                                                       |
