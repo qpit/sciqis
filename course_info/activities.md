@@ -68,4 +68,4 @@
 3. _Practice_: [Profile your code](../exercises/profile-your-code.md)
 4. _Demo_: QuTiP
 5. _Practice_: [Try out QuTiP](../exercises/try-out-qutip.md)
-6. _Practice_: If you have time left, start or continue the [Random circuit sampling](../exercises/random-circuit-sampling.md) exercise
+6. _Practice_: If you any have time left, start or continue the [Random circuit sampling](../exercises/random-circuit-sampling.md) exercise
