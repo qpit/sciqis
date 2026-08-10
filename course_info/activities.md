@@ -59,3 +59,13 @@
 4. _Demo_: Profiling and optimising code 
 
 11:45: Visit by Marjan and Ingrid from Skylab who will present their innovation and entrepreneurship opportunities
+
+
+## Day 6
+
+1. _Practice_: Finalise the [Tutorialize continuous variable states](../exercises/tutorialize_continuous_variables.md) exercise
+2. _Peer review_: Give feedback on each other's notebooks
+3. _Practice_: [Profile your code](../exercises/profile-your-code.md)
+4. _Demo_: QuTiP
+5. _Practice_: [Try out QuTiP](../exercises/try-out-qutip.md)
+6. _Practice_: If you have time left, start or continue the [Random circuit sampling](../exercises/random-circuit-sampling.md) exercise
