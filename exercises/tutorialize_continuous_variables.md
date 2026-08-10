@@ -10,12 +10,14 @@ Some of you are almost experts on CV quantum optics, some of you may have only b
 2. Start playing around with ways to visualise or otherwise present some basic and/or advanced concepts from continuous variables (see suggestions below if you don't know where to start).
 3. Gradually combine your findings into a nicely formatted single notebook. Include Markdown cells with section headers, explanatory text and formulas. Try to make a coherent narrative throughout. Don't worry too much about getting everything perfectly right – think of this as a first draft you might improve upon later.
 4. At the end of the day, submit your notebook as a pull request on the sciqis Github repository (instructions below). On Monday, you will give feedback to each other.
+5. (Monday) Give feedback on two fellow students' notebook.
 
-There are four objectives of this exercise:
+There are five objectives of this exercise:
 * Practice writing a computational narrative in the form of a notebook with text, code, and static + interactive/animated plots.
 * Learn about continuous variables and Gaussian states.
 * Get more experience with visualising data or functions in an informative way, perhaps using interactive plots with ipywidgets or animated plots with Matplotlib's animation module.
 * Try out a Github pull request workflow.
+* Practice 1) reading other people's code and 2) giving constructive feedback.
 
 
 ### References
@@ -61,3 +63,12 @@ Instead of just sharing your notebook on Discord, you will practice a Github pul
 5. Confirm that the pull request is visible in the main course repository: https://github.com/qpit/sciqis/pulls
 
 In case this doesn't work at all, the fallback solution is to send your notebook to me by direct message on Discord.
+
+### Instructions for giving peer feedback
+
+1. Install Github CLI if you don't already have it (if you can run the `gh` command in your terminal, it's installed). Run `gh auth login` to authorize `gh` against the Github servers through browser login.
+2. You will be assigned two fellow students' notebooks to review. They should belong to a specific [pull request](https://github.com/qpit/sciqis/pulls), each with a specific PR number.
+3. In your terminal, go to the folder containing your fork of the qpit/sciqis repository. Now download and check out the branch containing the assigned pull request using `gh pr checkout <PR number>`. You should now be able to see your fellow student's notebook and open it in Jupyter Lab, VS Code, etc.
+4. Read the notebook. Run the code if needed. Study the plots. Spend 10-15 minutes max.
+5. Now, go to the pull request on Github, https://github.com/qpit/sciqis/pull/PR-number (replace PR-number), and add your feedback as a comment at the bottom: What did you like about the notebook? Did you understand what was presented? Were the visuals interesting and informative? Did the code run without problems? Any other comments?
+6. Now, repeat with the other assigned notebook.
