@@ -75,9 +75,7 @@
 
 1. Follow-up on yesterday
 2. Continue QuTiP for a bit?
-3. _Demo_: Data input/output, signal processing
-4. _Practice_: [Data analysis and processing of real squeezing data](../exercises/analyse-squeezing-data.md)
-5. Information about project. Decide groups (1-3 persons). Start thinking of topic.
-
-
-
+3. [_Quiz_](https://vevox.app/#/m/136262325)
+4. _Demo_: Data input/output, signal processing
+5. _Practice_: [Data analysis and processing of real squeezing data](../exercises/analyse-squeezing-data.md)
+6. Information about project. Decide groups (1-3 persons). Start thinking of topic.
