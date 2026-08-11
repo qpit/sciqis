@@ -79,3 +79,4 @@
 4. _Demo_: Data input/output, signal processing
 5. _Practice_: [Data analysis and processing of real squeezing data](../exercises/analyse-squeezing-data.md)
 6. Information about project. Decide groups (1-3 persons). Start thinking of topic.
+7. _Practice_: Here is a Mystery Signal in [.hdf5](https://www.dropbox.com/scl/fi/qxd67t2wvc4baw54vvo3i/mystery_signal.hdf5?rlkey=z01pb0um8enovaumudg5djw9n&st=vazp5w6e&dl=0) and [.npy](https://www.dropbox.com/scl/fi/7v82so34src7pop29e0om/mystery_signal.npy?rlkey=0ucwynjfzkz72d8xsb4pl0zkt&st=aposxuif&dl=0) formats. Pick one. What secret is hidden in the Mystery Signal? The first one to tell me in person or on Discord (DM me) gets a chocolate bar! Please, don't ask an AI.
