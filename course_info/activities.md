@@ -69,3 +69,15 @@
 4. _Demo_: QuTiP
 5. _Practice_: [Try out QuTiP](../exercises/try-out-qutip.md)
 6. _Practice_: If you any have time left, start or continue the [Random circuit sampling](../exercises/random-circuit-sampling.md) exercise
+
+
+## Day 7
+
+1. Follow-up on yesterday
+2. Continue QuTiP for a bit?
+3. _Demo_: Data input/output, signal processing
+4. _Practice_: [Data analysis and processing of real squeezing data](../exercises/analyse-squeezing-data.md)
+5. Information about project. Decide groups (1-3 persons). Start thinking of topic.
+
+
+
