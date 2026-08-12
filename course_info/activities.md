@@ -80,3 +80,9 @@
 5. _Practice_: [Data analysis and processing of real squeezing data](../exercises/analyse-squeezing-data.md)
 6. Information about project. Decide groups (1-3 persons). Start thinking of topic.
 7. _Practice_: Here is a Mystery Signal in [.hdf5](https://www.dropbox.com/scl/fi/qxd67t2wvc4baw54vvo3i/mystery_signal.hdf5?rlkey=z01pb0um8enovaumudg5djw9n&st=vazp5w6e&dl=0) and [.npy](https://www.dropbox.com/scl/fi/7v82so34src7pop29e0om/mystery_signal.npy?rlkey=0ucwynjfzkz72d8xsb4pl0zkt&st=aposxuif&dl=0) formats. Pick one. What secret is hidden in the Mystery Signal? The first one to tell me in person or on Discord (DM me) gets a chocolate bar! Please, don't ask an AI.
+
+
+## Day 8
+
+1. _Mini-project_: Emulation of a quantum state generation experiment. Follow along with the instructions in the [Kitten tomography](../exercises/kitten-tomography.ipynb) notebook.
+2. Define your project. When you have decided on a project (deadline by end of today), write briefly about what you intend to do on the [#projects](https://discord.com/channels/1527267313563205773/1536691792307683339) channel. Before tomorrow (Thursday) noon, you should write a slightly longer synopsis with bullet points on what you plan to work on (both science and computing aspects).
